@@ -2,14 +2,16 @@
 
 自动同步 GitHub 用户 [nichenlu5](https://github.com/nichenlu5) 的公开 Star 收藏，生成结构化 JSON，便于其他工具和 AI 读取与分析。
 
-- 当前收藏总数：**126**
-- 数据最后更新时间（UTC）：**2026-12-07T11:44:46Z**
+- 当前收藏总数：**128**
+- 数据最后更新时间（UTC）：**2026-12-08T13:25:07Z**
 - 数据文件：[`data/stars.json`](data/stars.json)
 
 ## 最近 Star 的项目
 
 | 仓库 | 描述 | Star 时间 |
 | --- | --- | --- |
+| [M1n-n9/academic-ppt-master](https://github.com/M1n-n9/academic-ppt-master) | Turn papers into editable academic PPTX decks | 2026-12-07T12:40:42Z |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He | 2026-12-07T12:32:12Z |
 | [changexbc/workbuddy-switch](https://github.com/changexbc/workbuddy-switch) | WorkBuddy、CodeBuddy  账号切换，支持积分到期监控、积分统计与 Token 统计，agent 状态悬浮窗。 | 2026-10-26T08:13:03Z |
 | [VITASID57/bluntcore-intimacy-lab](https://github.com/VITASID57/bluntcore-intimacy-lab) | 🧬 钝核｜人机亲密实验室 · Bluntcore Intimacy Lab｜人机恋、成人 AI、Prompt、Memory、Agent、模型床测与实验记录。https://x.com/QloveDudu | 2026-10-23T14:52:01Z |
 | [xiaolai/the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) | One has no future if one couldn't teach themself. | 2026-10-23T14:50:53Z |
@@ -18,14 +20,12 @@
 | [engineerapart/TheRemoteFreelancer](https://github.com/engineerapart/TheRemoteFreelancer) | Listing of community-curated resources to find topical remote freelance & contract work for software developers, web designers, and more! | 2026-10-06T02:19:43Z |
 | [greatghoul/remote-working](https://github.com/greatghoul/remote-working) | 收集整理远程工作相关的资料 | 2026-10-06T02:19:37Z |
 | [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) | Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies | 2026-10-06T02:19:30Z |
-| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow. | 2026-10-06T02:18:21Z |
-| [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama) | 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama - An AI-Powered End-to-End Short Drama Generator "One Sentence to Complete Drama: Fully Automated from Script to Final Video" | 2026-10-06T02:18:15Z |
 
 ## 常见编程语言
 
 | 名称 | 数量 |
 | --- | ---: |
-| Python | 28 |
+| Python | 30 |
 | TypeScript | 24 |
 | Jupyter Notebook | 12 |
 | JavaScript | 6 |
