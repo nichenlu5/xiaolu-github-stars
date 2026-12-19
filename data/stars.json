@@ -2,7 +2,7 @@
   "metadata": {
     "username": "nichenlu5",
     "total_count": 127,
-    "generated_at": "2026-12-18T08:27:57Z",
+    "generated_at": "2026-12-19T08:05:34Z",
     "source": "https://github.com/nichenlu5?tab=stars"
   },
   "repositories": [
@@ -43,12 +43,12 @@
         "slide",
         "slides"
       ],
-      "stargazers_count": 85408,
-      "forks_count": 6579,
+      "stargazers_count": 85560,
+      "forks_count": 6584,
       "archived": false,
       "created_at": "2025-12-10T06:54:33Z",
-      "updated_at": "2026-12-18T08:24:14Z",
-      "pushed_at": "2026-12-18T06:49:40Z",
+      "updated_at": "2026-12-19T08:03:17Z",
+      "pushed_at": "2026-12-19T06:26:38Z",
       "starred_at": "2026-12-07T12:32:12Z"
     },
     {
@@ -60,11 +60,11 @@
       "homepage": "",
       "language": "JavaScript",
       "topics": [],
-      "stargazers_count": 1329,
-      "forks_count": 189,
+      "stargazers_count": 1340,
+      "forks_count": 190,
       "archived": false,
       "created_at": "2026-10-16T15:46:10Z",
-      "updated_at": "2026-12-18T04:07:34Z",
+      "updated_at": "2026-12-19T02:18:48Z",
       "pushed_at": "2026-12-15T22:58:30Z",
       "starred_at": "2026-10-23T14:52:01Z"
     },
@@ -77,11 +77,11 @@
       "homepage": "",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stargazers_count": 19672,
+      "stargazers_count": 19674,
       "forks_count": 18145,
       "archived": false,
       "created_at": "2019-03-14T14:12:13Z",
-      "updated_at": "2026-12-18T05:42:11Z",
+      "updated_at": "2026-12-18T17:21:20Z",
       "pushed_at": "2026-05-20T23:38:19Z",
       "starred_at": "2026-10-23T14:50:53Z"
     },
@@ -94,11 +94,11 @@
       "homepage": "",
       "language": null,
       "topics": [],
-      "stargazers_count": 16394,
-      "forks_count": 783,
+      "stargazers_count": 16404,
+      "forks_count": 784,
       "archived": false,
       "created_at": "2023-05-09T00:59:03Z",
-      "updated_at": "2026-12-18T07:51:14Z",
+      "updated_at": "2026-12-19T07:56:51Z",
       "pushed_at": "2026-10-14T01:30:37Z",
       "starred_at": "2026-10-17T06:27:59Z"
     },
@@ -111,11 +111,11 @@
       "homepage": null,
       "language": null,
       "topics": [],
-      "stargazers_count": 9023,
-      "forks_count": 711,
+      "stargazers_count": 9024,
+      "forks_count": 712,
       "archived": false,
       "created_at": "2015-09-02T11:03:26Z",
-      "updated_at": "2026-12-17T18:04:38Z",
+      "updated_at": "2026-12-19T03:01:03Z",
       "pushed_at": "2026-10-22T00:15:32Z",
       "starred_at": "2026-10-06T02:19:50Z"
     },
@@ -134,11 +134,11 @@
         "remote-work",
         "upwork"
       ],
-      "stargazers_count": 7629,
+      "stargazers_count": 7631,
       "forks_count": 462,
       "archived": false,
       "created_at": "2016-10-23T22:04:16Z",
-      "updated_at": "2026-12-16T19:44:08Z",
+      "updated_at": "2026-12-19T06:03:52Z",
       "pushed_at": "2026-12-08T21:31:42Z",
       "starred_at": "2026-10-06T02:19:43Z"
     },
@@ -159,11 +159,11 @@
         "telecommunications",
         "work-from-home"
       ],
-      "stargazers_count": 11862,
-      "forks_count": 901,
+      "stargazers_count": 11861,
+      "forks_count": 899,
       "archived": false,
       "created_at": "2013-10-22T03:17:29Z",
-      "updated_at": "2026-12-17T13:47:12Z",
+      "updated_at": "2026-12-18T08:39:38Z",
       "pushed_at": "2026-12-17T01:39:00Z",
       "starred_at": "2026-10-06T02:19:37Z"
     },
@@ -186,12 +186,12 @@
         "remote-job",
         "remote-work"
       ],
-      "stargazers_count": 41415,
-      "forks_count": 3991,
+      "stargazers_count": 41417,
+      "forks_count": 3990,
       "archived": false,
       "created_at": "2015-10-13T03:49:25Z",
-      "updated_at": "2026-12-18T08:10:39Z",
-      "pushed_at": "2026-12-16T19:09:54Z",
+      "updated_at": "2026-12-19T00:16:09Z",
+      "pushed_at": "2026-12-18T10:13:17Z",
       "starred_at": "2026-10-06T02:19:30Z"
     },
     {
@@ -224,12 +224,12 @@
         "video-generation",
         "workflow-automation"
       ],
-      "stargazers_count": 24764,
-      "forks_count": 4543,
+      "stargazers_count": 24822,
+      "forks_count": 4548,
       "archived": false,
       "created_at": "2026-01-29T10:25:45Z",
-      "updated_at": "2026-12-18T07:54:32Z",
-      "pushed_at": "2026-12-17T14:19:20Z",
+      "updated_at": "2026-12-19T08:01:25Z",
+      "pushed_at": "2026-12-18T18:46:00Z",
       "starred_at": "2026-10-06T02:18:21Z"
     },
     {
@@ -241,11 +241,11 @@
       "homepage": "",
       "language": "TypeScript",
       "topics": [],
-      "stargazers_count": 18507,
-      "forks_count": 3442,
+      "stargazers_count": 18521,
+      "forks_count": 3444,
       "archived": false,
       "created_at": "2026-01-05T11:38:30Z",
-      "updated_at": "2026-12-18T07:05:38Z",
+      "updated_at": "2026-12-19T07:38:05Z",
       "pushed_at": "2026-12-18T07:55:18Z",
       "starred_at": "2026-10-06T02:18:15Z"
     },
@@ -263,11 +263,11 @@
         "codex-skills",
         "openclaw-skills"
       ],
-      "stargazers_count": 28498,
+      "stargazers_count": 28516,
       "forks_count": 3080,
       "archived": false,
       "created_at": "2026-01-13T03:04:56Z",
-      "updated_at": "2026-12-18T08:23:25Z",
+      "updated_at": "2026-12-19T07:57:01Z",
       "pushed_at": "2026-11-20T05:47:41Z",
       "starred_at": "2026-10-06T02:18:03Z"
     },
@@ -280,12 +280,12 @@
       "homepage": "https://blog.aistar.cool",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 3684,
+      "stargazers_count": 3686,
       "forks_count": 362,
       "archived": false,
       "created_at": "2026-02-09T12:55:08Z",
-      "updated_at": "2026-12-17T10:45:14Z",
-      "pushed_at": "2026-12-18T08:14:01Z",
+      "updated_at": "2026-12-19T04:15:03Z",
+      "pushed_at": "2026-12-19T07:53:45Z",
       "starred_at": "2026-10-06T02:17:51Z"
     },
     {
@@ -318,11 +318,11 @@
         "wechat-public-account",
         "weixin"
       ],
-      "stargazers_count": 3848,
+      "stargazers_count": 3850,
       "forks_count": 428,
       "archived": false,
       "created_at": "2026-01-11T06:36:13Z",
-      "updated_at": "2026-12-18T03:11:59Z",
+      "updated_at": "2026-12-19T05:19:45Z",
       "pushed_at": "2026-12-04T03:39:49Z",
       "starred_at": "2026-10-06T02:17:44Z"
     },
@@ -342,11 +342,11 @@
         "xiaohongshu",
         "youtube"
       ],
-      "stargazers_count": 17607,
+      "stargazers_count": 17621,
       "forks_count": 2983,
       "archived": false,
       "created_at": "2023-12-04T07:49:16Z",
-      "updated_at": "2026-12-18T08:18:22Z",
+      "updated_at": "2026-12-19T08:02:44Z",
       "pushed_at": "2026-11-27T03:07:43Z",
       "starred_at": "2026-10-06T02:17:37Z"
     },
@@ -365,11 +365,11 @@
         "video-translation",
         "voice-cloning"
       ],
-      "stargazers_count": 19682,
-      "forks_count": 2177,
+      "stargazers_count": 19692,
+      "forks_count": 2179,
       "archived": false,
       "created_at": "2024-08-09T11:19:52Z",
-      "updated_at": "2026-12-18T08:11:18Z",
+      "updated_at": "2026-12-19T05:39:37Z",
       "pushed_at": "2026-12-17T10:56:14Z",
       "starred_at": "2026-10-06T02:17:30Z"
     },
@@ -389,11 +389,11 @@
         "moviepy",
         "python"
       ],
-      "stargazers_count": 12139,
-      "forks_count": 1644,
+      "stargazers_count": 12148,
+      "forks_count": 1645,
       "archived": false,
       "created_at": "2024-08-12T13:29:01Z",
-      "updated_at": "2026-12-18T08:18:58Z",
+      "updated_at": "2026-12-19T07:48:33Z",
       "pushed_at": "2026-10-24T17:22:04Z",
       "starred_at": "2026-10-06T02:17:24Z"
     },
@@ -411,11 +411,11 @@
         "shadcn-ui",
         "stripe"
       ],
-      "stargazers_count": 16299,
-      "forks_count": 2766,
+      "stargazers_count": 16302,
+      "forks_count": 2764,
       "archived": false,
       "created_at": "2024-09-10T00:18:56Z",
-      "updated_at": "2026-12-17T18:52:43Z",
+      "updated_at": "2026-12-19T01:52:33Z",
       "pushed_at": "2025-12-11T22:35:37Z",
       "starred_at": "2026-10-06T02:16:50Z"
     },
@@ -449,11 +449,11 @@
         "typesafe",
         "typescript"
       ],
-      "stargazers_count": 16614,
-      "forks_count": 2006,
+      "stargazers_count": 16617,
+      "forks_count": 2005,
       "archived": false,
       "created_at": "2023-12-01T13:54:36Z",
-      "updated_at": "2026-12-18T08:27:43Z",
+      "updated_at": "2026-12-19T07:47:18Z",
       "pushed_at": "2026-12-17T11:24:21Z",
       "starred_at": "2026-10-06T02:16:43Z"
     },
@@ -475,11 +475,11 @@
         "twitter",
         "youtube"
       ],
-      "stargazers_count": 32737,
+      "stargazers_count": 32741,
       "forks_count": 3490,
       "archived": false,
       "created_at": "2024-02-12T11:20:42Z",
-      "updated_at": "2026-12-18T01:05:49Z",
+      "updated_at": "2026-12-19T06:33:44Z",
       "pushed_at": "2026-09-15T22:35:17Z",
       "starred_at": "2026-10-06T02:16:35Z"
     },
@@ -517,11 +517,11 @@
       "homepage": "https://howto-make-more-money.easychen.vercel.app/",
       "language": "PHP",
       "topics": [],
-      "stargazers_count": 18784,
+      "stargazers_count": 18785,
       "forks_count": 1841,
       "archived": false,
       "created_at": "2016-03-13T12:22:03Z",
-      "updated_at": "2026-12-17T01:37:04Z",
+      "updated_at": "2026-12-18T12:52:43Z",
       "pushed_at": "2024-03-28T04:24:22Z",
       "starred_at": "2026-10-06T02:16:17Z"
     },
@@ -538,12 +538,12 @@
         "indie",
         "indie-developer"
       ],
-      "stargazers_count": 62785,
-      "forks_count": 5742,
+      "stargazers_count": 62812,
+      "forks_count": 5748,
       "archived": false,
       "created_at": "2017-09-21T11:08:23Z",
-      "updated_at": "2026-12-18T08:26:19Z",
-      "pushed_at": "2026-12-18T08:16:23Z",
+      "updated_at": "2026-12-19T07:30:32Z",
+      "pushed_at": "2026-12-19T03:43:00Z",
       "starred_at": "2026-10-06T02:16:08Z"
     },
     {
@@ -557,11 +557,11 @@
       "topics": [
         "indiehackers"
       ],
-      "stargazers_count": 3959,
+      "stargazers_count": 3960,
       "forks_count": 428,
       "archived": false,
       "created_at": "2023-12-22T16:22:29Z",
-      "updated_at": "2026-12-17T05:55:19Z",
+      "updated_at": "2026-12-19T02:03:20Z",
       "pushed_at": "2026-12-12T10:29:43Z",
       "starred_at": "2026-10-06T02:15:56Z"
     },
@@ -574,11 +574,11 @@
       "homepage": "https://ft07.com/opb-quick-start?mtm_campaign=github&mtm_kwd=opbmv2",
       "language": "PHP",
       "topics": [],
-      "stargazers_count": 17192,
+      "stargazers_count": 17198,
       "forks_count": 1934,
       "archived": false,
       "created_at": "2024-03-27T09:41:20Z",
-      "updated_at": "2026-12-18T07:45:13Z",
+      "updated_at": "2026-12-19T07:23:08Z",
       "pushed_at": "2026-04-23T10:19:11Z",
       "starred_at": "2026-10-06T02:15:40Z"
     },
@@ -608,11 +608,11 @@
       "homepage": null,
       "language": "HTML",
       "topics": [],
-      "stargazers_count": 65,
+      "stargazers_count": 66,
       "forks_count": 9,
       "archived": false,
       "created_at": "2026-01-13T11:28:32Z",
-      "updated_at": "2026-12-18T02:33:05Z",
+      "updated_at": "2026-12-18T14:24:00Z",
       "pushed_at": "2026-12-07T06:03:54Z",
       "starred_at": "2026-10-05T07:13:22Z"
     },
@@ -625,11 +625,11 @@
       "homepage": null,
       "language": "C",
       "topics": [],
-      "stargazers_count": 20,
+      "stargazers_count": 22,
       "forks_count": 5,
       "archived": false,
       "created_at": "2026-01-13T09:14:15Z",
-      "updated_at": "2026-12-17T05:00:04Z",
+      "updated_at": "2026-12-18T16:42:49Z",
       "pushed_at": "2026-12-05T16:19:55Z",
       "starred_at": "2026-10-05T07:13:08Z"
     },
@@ -642,11 +642,11 @@
       "homepage": "",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 61397,
-      "forks_count": 8632,
+      "stargazers_count": 61418,
+      "forks_count": 8629,
       "archived": false,
       "created_at": "2025-10-13T13:46:35Z",
-      "updated_at": "2026-12-18T07:24:47Z",
+      "updated_at": "2026-12-19T07:37:48Z",
       "pushed_at": "2026-09-07T20:06:43Z",
       "starred_at": "2026-10-05T07:10:03Z"
     },
@@ -659,12 +659,12 @@
       "homepage": "https://huggingface.co/docs/lerobot",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 29550,
-      "forks_count": 6284,
+      "stargazers_count": 29562,
+      "forks_count": 6289,
       "archived": false,
       "created_at": "2024-01-26T15:50:41Z",
-      "updated_at": "2026-12-18T08:11:47Z",
-      "pushed_at": "2026-12-18T03:26:25Z",
+      "updated_at": "2026-12-19T07:33:45Z",
+      "pushed_at": "2026-12-19T03:26:36Z",
       "starred_at": "2026-10-05T07:09:47Z"
     },
     {
@@ -676,11 +676,11 @@
       "homepage": null,
       "language": null,
       "topics": [],
-      "stargazers_count": 8557,
-      "forks_count": 806,
+      "stargazers_count": 8563,
+      "forks_count": 808,
       "archived": false,
       "created_at": "2024-05-10T22:07:52Z",
-      "updated_at": "2026-12-18T07:27:35Z",
+      "updated_at": "2026-12-19T01:41:09Z",
       "pushed_at": "2026-11-20T15:10:12Z",
       "starred_at": "2026-10-05T07:09:29Z"
     },
@@ -700,11 +700,11 @@
         "cursor",
         "skills"
       ],
-      "stargazers_count": 125535,
-      "forks_count": 13093,
+      "stargazers_count": 125673,
+      "forks_count": 13107,
       "archived": false,
       "created_at": "2026-02-15T20:20:26Z",
-      "updated_at": "2026-12-18T08:19:14Z",
+      "updated_at": "2026-12-19T07:59:36Z",
       "pushed_at": "2026-12-03T05:46:19Z",
       "starred_at": "2026-10-05T07:07:57Z"
     },
@@ -724,12 +724,12 @@
         "harness",
         "repository-level-context"
       ],
-      "stargazers_count": 59608,
-      "forks_count": 4719,
+      "stargazers_count": 59648,
+      "forks_count": 4721,
       "archived": false,
       "created_at": "2026-05-18T02:16:36Z",
-      "updated_at": "2026-12-18T08:20:20Z",
-      "pushed_at": "2026-12-18T06:23:49Z",
+      "updated_at": "2026-12-19T07:39:12Z",
+      "pushed_at": "2026-12-18T11:18:07Z",
       "starred_at": "2026-10-05T07:07:42Z"
     },
     {
@@ -745,12 +745,12 @@
         "browser-use",
         "dsh-plugin"
       ],
-      "stargazers_count": 11144,
-      "forks_count": 836,
+      "stargazers_count": 11154,
+      "forks_count": 839,
       "archived": false,
       "created_at": "2026-06-22T07:24:40Z",
-      "updated_at": "2026-12-18T07:42:16Z",
-      "pushed_at": "2026-12-18T05:35:18Z",
+      "updated_at": "2026-12-19T07:59:04Z",
+      "pushed_at": "2026-12-18T13:17:54Z",
       "starred_at": "2026-10-05T07:07:25Z"
     },
     {
@@ -775,12 +775,12 @@
         "scikit-learn",
         "scikit-learn-python"
       ],
-      "stargazers_count": 92890,
-      "forks_count": 23105,
+      "stargazers_count": 92903,
+      "forks_count": 23107,
       "archived": false,
       "created_at": "2021-03-03T01:34:05Z",
-      "updated_at": "2026-12-18T08:18:02Z",
-      "pushed_at": "2026-12-16T02:34:17Z",
+      "updated_at": "2026-12-19T07:29:16Z",
+      "pushed_at": "2026-12-19T06:07:22Z",
       "starred_at": "2026-09-30T11:32:58Z"
     },
     {
@@ -792,11 +792,11 @@
       "homepage": "",
       "language": null,
       "topics": [],
-      "stargazers_count": 9005,
+      "stargazers_count": 9006,
       "forks_count": 1105,
       "archived": false,
       "created_at": "2023-09-27T08:40:59Z",
-      "updated_at": "2026-12-18T06:09:43Z",
+      "updated_at": "2026-12-19T07:24:18Z",
       "pushed_at": "2026-08-06T12:46:02Z",
       "starred_at": "2026-09-29T15:24:51Z"
     },
@@ -817,11 +817,11 @@
         "self-directed-learning",
         "tutorial"
       ],
-      "stargazers_count": 71537,
-      "forks_count": 7083,
+      "stargazers_count": 71554,
+      "forks_count": 7085,
       "archived": false,
       "created_at": "2017-05-30T07:18:52Z",
-      "updated_at": "2026-12-18T08:09:18Z",
+      "updated_at": "2026-12-19T07:23:08Z",
       "pushed_at": "2026-12-15T12:04:12Z",
       "starred_at": "2026-09-29T09:48:00Z"
     },
@@ -834,11 +834,11 @@
       "homepage": "https://eternity4719.github.io/HowToLiveBetter/",
       "language": "HTML",
       "topics": [],
-      "stargazers_count": 79567,
-      "forks_count": 7061,
+      "stargazers_count": 79631,
+      "forks_count": 7064,
       "archived": false,
       "created_at": "2026-09-07T01:53:36Z",
-      "updated_at": "2026-12-18T08:20:53Z",
+      "updated_at": "2026-12-19T07:50:38Z",
       "pushed_at": "2026-12-09T02:16:22Z",
       "starred_at": "2026-09-29T03:37:00Z"
     },
@@ -858,11 +858,11 @@
         "model-context-protocol",
         "oauth"
       ],
-      "stargazers_count": 7791,
-      "forks_count": 709,
+      "stargazers_count": 7794,
+      "forks_count": 708,
       "archived": false,
       "created_at": "2026-08-28T12:57:24Z",
-      "updated_at": "2026-12-18T07:31:52Z",
+      "updated_at": "2026-12-19T04:51:25Z",
       "pushed_at": "2026-12-10T23:28:09Z",
       "starred_at": "2026-09-08T14:18:43Z"
     },
@@ -908,12 +908,12 @@
         "react",
         "teachers"
       ],
-      "stargazers_count": 460362,
-      "forks_count": 46905,
+      "stargazers_count": 460365,
+      "forks_count": 46909,
       "archived": false,
       "created_at": "2014-12-24T17:49:19Z",
-      "updated_at": "2026-12-18T08:02:46Z",
-      "pushed_at": "2026-12-18T07:54:26Z",
+      "updated_at": "2026-12-19T07:42:07Z",
+      "pushed_at": "2026-12-19T03:58:10Z",
       "starred_at": "2026-09-07T08:38:59Z"
     },
     {
@@ -925,11 +925,11 @@
       "homepage": "",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 65702,
-      "forks_count": 11275,
+      "stargazers_count": 65722,
+      "forks_count": 11281,
       "archived": false,
       "created_at": "2022-12-28T00:51:12Z",
-      "updated_at": "2026-12-18T07:57:48Z",
+      "updated_at": "2026-12-19T07:06:07Z",
       "pushed_at": "2025-11-12T19:52:34Z",
       "starred_at": "2026-09-07T08:38:42Z"
     },
@@ -956,12 +956,12 @@
         "pdfmerger",
         "self-hosted"
       ],
-      "stargazers_count": 99111,
-      "forks_count": 8882,
+      "stargazers_count": 99184,
+      "forks_count": 8886,
       "archived": false,
       "created_at": "2023-01-27T18:22:42Z",
-      "updated_at": "2026-12-18T08:26:43Z",
-      "pushed_at": "2026-12-18T07:01:21Z",
+      "updated_at": "2026-12-19T08:01:45Z",
+      "pushed_at": "2026-12-19T01:33:23Z",
       "starred_at": "2026-09-07T08:38:07Z"
     },
     {
@@ -987,12 +987,12 @@
         "startpage",
         "vue"
       ],
-      "stargazers_count": 27234,
+      "stargazers_count": 27239,
       "forks_count": 1990,
       "archived": false,
       "created_at": "2021-02-28T10:35:44Z",
-      "updated_at": "2026-12-18T07:33:13Z",
-      "pushed_at": "2026-12-17T12:42:20Z",
+      "updated_at": "2026-12-19T07:28:26Z",
+      "pushed_at": "2026-12-18T11:58:24Z",
       "starred_at": "2026-09-07T08:37:31Z"
     },
     {
@@ -1025,12 +1025,12 @@
         "web-os",
         "webtop"
       ],
-      "stargazers_count": 44398,
-      "forks_count": 4175,
+      "stargazers_count": 44395,
+      "forks_count": 4176,
       "archived": false,
       "created_at": "2024-03-03T01:44:32Z",
-      "updated_at": "2026-12-18T07:20:02Z",
-      "pushed_at": "2026-12-18T08:23:24Z",
+      "updated_at": "2026-12-19T07:47:38Z",
+      "pushed_at": "2026-12-19T08:03:18Z",
       "starred_at": "2026-09-07T08:37:09Z"
     },
     {
@@ -1163,7 +1163,7 @@
       "forks_count": 617,
       "archived": false,
       "created_at": "2024-03-10T16:46:46Z",
-      "updated_at": "2026-12-17T17:22:44Z",
+      "updated_at": "2026-12-19T07:33:30Z",
       "pushed_at": "2026-07-29T06:48:58Z",
       "starred_at": "2026-08-23T11:44:17Z"
     },
@@ -1183,12 +1183,12 @@
         "pandas",
         "python"
       ],
-      "stargazers_count": 38433,
-      "forks_count": 7745,
+      "stargazers_count": 38439,
+      "forks_count": 7744,
       "archived": false,
       "created_at": "2021-03-03T16:30:15Z",
-      "updated_at": "2026-12-18T07:38:42Z",
-      "pushed_at": "2026-12-18T08:10:28Z",
+      "updated_at": "2026-12-19T01:27:28Z",
+      "pushed_at": "2026-12-19T06:33:11Z",
       "starred_at": "2026-08-23T11:43:37Z"
     },
     {
@@ -1254,12 +1254,12 @@
         "tiva-c-series",
         "tm4c123"
       ],
-      "stargazers_count": 9439,
-      "forks_count": 1284,
+      "stargazers_count": 9441,
+      "forks_count": 1288,
       "archived": false,
       "created_at": "2017-09-24T02:23:36Z",
-      "updated_at": "2026-12-18T07:45:27Z",
-      "pushed_at": "2026-10-10T10:02:00Z",
+      "updated_at": "2026-12-19T03:16:19Z",
+      "pushed_at": "2026-12-19T02:50:04Z",
       "starred_at": "2026-08-23T11:41:26Z"
     },
     {
@@ -1278,11 +1278,11 @@
         "userscript",
         "violentmonkey"
       ],
-      "stargazers_count": 41307,
-      "forks_count": 2254,
+      "stargazers_count": 41459,
+      "forks_count": 2263,
       "archived": false,
       "created_at": "2021-09-27T08:47:55Z",
-      "updated_at": "2026-12-18T08:25:33Z",
+      "updated_at": "2026-12-19T08:04:48Z",
       "pushed_at": "2026-12-17T14:17:31Z",
       "starred_at": "2026-08-23T11:37:44Z"
     },
@@ -1295,11 +1295,11 @@
       "homepage": null,
       "language": "Python",
       "topics": [],
-      "stargazers_count": 772,
+      "stargazers_count": 773,
       "forks_count": 113,
       "archived": false,
       "created_at": "2026-07-05T09:37:43Z",
-      "updated_at": "2026-12-18T06:09:30Z",
+      "updated_at": "2026-12-19T08:00:54Z",
       "pushed_at": "2026-08-02T15:51:24Z",
       "starred_at": "2026-08-23T09:50:54Z"
     },
@@ -1322,11 +1322,11 @@
         "passive-income",
         "sideproject"
       ],
-      "stargazers_count": 12068,
+      "stargazers_count": 12069,
       "forks_count": 789,
       "archived": false,
       "created_at": "2017-05-03T17:30:35Z",
-      "updated_at": "2026-12-18T05:16:11Z",
+      "updated_at": "2026-12-19T06:14:34Z",
       "pushed_at": "2024-06-12T21:23:53Z",
       "starred_at": "2026-07-26T01:48:31Z"
     },
@@ -1339,11 +1339,11 @@
       "homepage": null,
       "language": null,
       "topics": [],
-      "stargazers_count": 8397,
+      "stargazers_count": 8398,
       "forks_count": 604,
       "archived": false,
       "created_at": "2021-04-10T16:23:40Z",
-      "updated_at": "2026-12-18T05:12:56Z",
+      "updated_at": "2026-12-19T07:20:48Z",
       "pushed_at": "2024-03-28T04:20:41Z",
       "starred_at": "2026-07-26T01:47:54Z"
     },
@@ -1367,11 +1367,11 @@
         "passive-income",
         "youtube"
       ],
-      "stargazers_count": 445,
+      "stargazers_count": 446,
       "forks_count": 54,
       "archived": false,
       "created_at": "2020-09-23T08:46:09Z",
-      "updated_at": "2026-12-16T01:31:23Z",
+      "updated_at": "2026-12-18T10:29:52Z",
       "pushed_at": "2020-09-29T11:51:05Z",
       "starred_at": "2026-07-26T01:47:29Z"
     },
@@ -1394,7 +1394,7 @@
         "prompt"
       ],
       "stargazers_count": 1256,
-      "forks_count": 358,
+      "forks_count": 359,
       "archived": false,
       "created_at": "2023-09-01T13:43:24Z",
       "updated_at": "2026-12-14T00:55:50Z",
@@ -1419,12 +1419,12 @@
         "publishing",
         "web-application"
       ],
-      "stargazers_count": 56050,
-      "forks_count": 12096,
+      "stargazers_count": 56056,
+      "forks_count": 12100,
       "archived": false,
       "created_at": "2013-05-04T11:09:13Z",
-      "updated_at": "2026-12-18T07:18:30Z",
-      "pushed_at": "2026-12-18T07:37:09Z",
+      "updated_at": "2026-12-19T07:47:32Z",
+      "pushed_at": "2026-12-19T06:24:41Z",
       "starred_at": "2026-07-26T01:45:19Z"
     },
     {
@@ -1457,12 +1457,12 @@
         "svelte",
         "svelte5"
       ],
-      "stargazers_count": 68428,
-      "forks_count": 6305,
+      "stargazers_count": 68452,
+      "forks_count": 6309,
       "archived": false,
       "created_at": "2021-01-25T20:54:01Z",
-      "updated_at": "2026-12-18T07:28:04Z",
-      "pushed_at": "2026-12-18T07:33:16Z",
+      "updated_at": "2026-12-19T08:00:04Z",
+      "pushed_at": "2026-12-18T15:51:09Z",
       "starred_at": "2026-07-26T01:44:52Z"
     },
     {
@@ -1474,11 +1474,11 @@
       "homepage": null,
       "language": "Python",
       "topics": [],
-      "stargazers_count": 57574,
+      "stargazers_count": 57577,
       "forks_count": 7746,
       "archived": false,
       "created_at": "2025-05-14T08:43:59Z",
-      "updated_at": "2026-12-18T03:35:45Z",
+      "updated_at": "2026-12-19T06:00:05Z",
       "pushed_at": "2026-06-24T14:16:03Z",
       "starred_at": "2026-07-26T01:44:22Z"
     },
@@ -1491,11 +1491,11 @@
       "homepage": "",
       "language": null,
       "topics": [],
-      "stargazers_count": 71901,
-      "forks_count": 13583,
+      "stargazers_count": 71878,
+      "forks_count": 13582,
       "archived": true,
       "created_at": "2023-06-09T12:14:34Z",
-      "updated_at": "2026-12-18T08:14:43Z",
+      "updated_at": "2026-12-19T07:03:39Z",
       "pushed_at": "2026-12-08T10:03:09Z",
       "starred_at": "2026-07-26T01:43:29Z"
     },
@@ -1523,12 +1523,12 @@
         "workflow-automation",
         "youtube-shorts"
       ],
-      "stargazers_count": 149631,
-      "forks_count": 24177,
+      "stargazers_count": 149742,
+      "forks_count": 24192,
       "archived": false,
       "created_at": "2024-03-11T02:57:34Z",
-      "updated_at": "2026-12-18T08:26:07Z",
-      "pushed_at": "2026-12-17T06:01:30Z",
+      "updated_at": "2026-12-19T07:58:33Z",
+      "pushed_at": "2026-12-19T01:19:19Z",
       "starred_at": "2026-07-26T01:42:59Z"
     },
     {
@@ -1557,11 +1557,11 @@
         "tool",
         "xiaohongshu"
       ],
-      "stargazers_count": 30107,
-      "forks_count": 5129,
+      "stargazers_count": 30386,
+      "forks_count": 5175,
       "archived": false,
       "created_at": "2025-02-24T08:03:24Z",
-      "updated_at": "2026-12-18T08:26:50Z",
+      "updated_at": "2026-12-19T07:59:49Z",
       "pushed_at": "2026-12-18T06:05:24Z",
       "starred_at": "2026-07-26T01:42:31Z"
     },
@@ -1586,11 +1586,11 @@
         "prompt-engineering",
         "rag"
       ],
-      "stargazers_count": 80895,
-      "forks_count": 8837,
+      "stargazers_count": 80914,
+      "forks_count": 8840,
       "archived": false,
       "created_at": "2022-12-16T16:04:50Z",
-      "updated_at": "2026-12-18T08:11:01Z",
+      "updated_at": "2026-12-19T08:03:29Z",
       "pushed_at": "2026-03-11T20:09:13Z",
       "starred_at": "2026-07-26T01:37:47Z"
     },
@@ -1661,11 +1661,11 @@
         "text-to-video"
       ],
       "stargazers_count": 6492,
-      "forks_count": 827,
+      "forks_count": 828,
       "archived": false,
       "created_at": "2023-02-09T18:22:52Z",
       "updated_at": "2026-12-17T16:53:49Z",
-      "pushed_at": "2026-12-17T12:46:04Z",
+      "pushed_at": "2026-12-18T12:24:45Z",
       "starred_at": "2026-07-26T01:36:52Z"
     },
     {
@@ -1686,12 +1686,12 @@
         "hacktoberfest",
         "prompt-engineering"
       ],
-      "stargazers_count": 42239,
-      "forks_count": 5602,
+      "stargazers_count": 42261,
+      "forks_count": 5608,
       "archived": false,
       "created_at": "2025-06-11T16:57:39Z",
-      "updated_at": "2026-12-18T07:58:22Z",
-      "pushed_at": "2026-12-18T03:41:00Z",
+      "updated_at": "2026-12-19T05:32:12Z",
+      "pushed_at": "2026-12-18T22:41:49Z",
       "starred_at": "2026-07-26T01:22:15Z"
     },
     {
@@ -1720,11 +1720,11 @@
         "prompt-engineering",
         "prompts"
       ],
-      "stargazers_count": 14088,
+      "stargazers_count": 14100,
       "forks_count": 1479,
       "archived": false,
       "created_at": "2025-11-23T07:17:48Z",
-      "updated_at": "2026-12-18T08:07:30Z",
+      "updated_at": "2026-12-19T05:18:24Z",
       "pushed_at": "2026-11-28T16:02:30Z",
       "starred_at": "2026-07-26T01:21:24Z"
     },
@@ -1747,12 +1747,12 @@
         "prompt",
         "prompt-engineering"
       ],
-      "stargazers_count": 9485,
-      "forks_count": 935,
+      "stargazers_count": 9493,
+      "forks_count": 938,
       "archived": false,
       "created_at": "2024-01-19T15:15:10Z",
-      "updated_at": "2026-12-18T06:57:23Z",
-      "pushed_at": "2026-12-16T08:35:45Z",
+      "updated_at": "2026-12-19T07:06:03Z",
+      "pushed_at": "2026-12-18T08:34:03Z",
       "starred_at": "2026-07-26T01:21:11Z"
     },
     {
@@ -1774,11 +1774,11 @@
         "prompt-engineering",
         "prompts"
       ],
-      "stargazers_count": 6396,
+      "stargazers_count": 6397,
       "forks_count": 541,
       "archived": false,
       "created_at": "2023-04-24T06:17:37Z",
-      "updated_at": "2026-12-17T02:30:19Z",
+      "updated_at": "2026-12-18T11:14:06Z",
       "pushed_at": "2026-08-25T13:49:20Z",
       "starred_at": "2026-07-26T01:20:07Z"
     },
@@ -1803,11 +1803,11 @@
         "prompt",
         "writing"
       ],
-      "stargazers_count": 5112,
+      "stargazers_count": 5114,
       "forks_count": 402,
       "archived": false,
       "created_at": "2023-04-11T15:56:20Z",
-      "updated_at": "2026-12-18T03:45:59Z",
+      "updated_at": "2026-12-19T06:10:35Z",
       "pushed_at": "2024-01-25T08:48:12Z",
       "starred_at": "2026-07-26T01:19:10Z"
     },
@@ -1820,11 +1820,11 @@
       "homepage": "",
       "language": "Jinja",
       "topics": [],
-      "stargazers_count": 4773,
-      "forks_count": 556,
+      "stargazers_count": 4772,
+      "forks_count": 557,
       "archived": false,
       "created_at": "2025-05-15T20:58:16Z",
-      "updated_at": "2026-12-18T00:21:43Z",
+      "updated_at": "2026-12-18T16:31:13Z",
       "pushed_at": "2025-11-17T20:40:23Z",
       "starred_at": "2026-07-26T01:18:51Z"
     },
@@ -1846,11 +1846,11 @@
         "prompts",
         "smarter"
       ],
-      "stargazers_count": 2298,
+      "stargazers_count": 2299,
       "forks_count": 295,
       "archived": false,
       "created_at": "2023-04-06T13:04:16Z",
-      "updated_at": "2026-12-17T18:32:45Z",
+      "updated_at": "2026-12-19T06:32:09Z",
       "pushed_at": "2024-10-10T07:28:11Z",
       "starred_at": "2026-07-26T01:18:28Z"
     },
@@ -1882,12 +1882,12 @@
         "prompts-chat",
         "typescript"
       ],
-      "stargazers_count": 180264,
-      "forks_count": 22872,
+      "stargazers_count": 180341,
+      "forks_count": 22877,
       "archived": false,
       "created_at": "2022-12-05T13:54:13Z",
-      "updated_at": "2026-12-18T08:23:48Z",
-      "pushed_at": "2026-12-18T07:15:03Z",
+      "updated_at": "2026-12-19T07:40:30Z",
+      "pushed_at": "2026-12-19T07:05:37Z",
       "starred_at": "2026-07-26T01:17:15Z"
     },
     {
@@ -1899,12 +1899,12 @@
       "homepage": "",
       "language": "Rust",
       "topics": [],
-      "stargazers_count": 139009,
-      "forks_count": 21988,
+      "stargazers_count": 139114,
+      "forks_count": 22008,
       "archived": false,
       "created_at": "2025-04-13T05:37:54Z",
-      "updated_at": "2026-12-18T08:26:03Z",
-      "pushed_at": "2026-12-18T08:07:08Z",
+      "updated_at": "2026-12-19T07:48:33Z",
+      "pushed_at": "2026-12-19T06:57:10Z",
       "starred_at": "2026-07-25T15:39:24Z"
     },
     {
@@ -1926,12 +1926,12 @@
         "llm",
         "openai"
       ],
-      "stargazers_count": 95809,
-      "forks_count": 12882,
+      "stargazers_count": 95859,
+      "forks_count": 12892,
       "archived": false,
       "created_at": "2024-03-13T03:33:31Z",
-      "updated_at": "2026-12-18T08:21:35Z",
-      "pushed_at": "2026-12-18T07:05:23Z",
+      "updated_at": "2026-12-19T07:59:06Z",
+      "pushed_at": "2026-12-19T07:45:35Z",
       "starred_at": "2026-07-25T15:38:18Z"
     },
     {
@@ -1948,12 +1948,12 @@
         "ai-agents",
         "mcp"
       ],
-      "stargazers_count": 57834,
-      "forks_count": 6797,
+      "stargazers_count": 57869,
+      "forks_count": 6799,
       "archived": false,
       "created_at": "2024-08-23T19:03:36Z",
-      "updated_at": "2026-12-18T07:42:00Z",
-      "pushed_at": "2026-12-18T08:21:23Z",
+      "updated_at": "2026-12-19T07:50:16Z",
+      "pushed_at": "2026-12-18T17:32:08Z",
       "starred_at": "2026-07-25T15:37:54Z"
     },
     {
@@ -1973,12 +1973,12 @@
         "mcp-client",
         "mcp-server"
       ],
-      "stargazers_count": 110051,
-      "forks_count": 15176,
+      "stargazers_count": 110070,
+      "forks_count": 15178,
       "archived": false,
       "created_at": "2025-04-17T17:04:31Z",
-      "updated_at": "2026-12-18T08:23:28Z",
-      "pushed_at": "2026-12-18T01:11:32Z",
+      "updated_at": "2026-12-19T07:19:43Z",
+      "pushed_at": "2026-12-19T01:09:12Z",
       "starred_at": "2026-07-25T15:37:26Z"
     },
     {
@@ -1990,12 +1990,12 @@
       "homepage": "https://opencode.ai",
       "language": "Rust",
       "topics": [],
-      "stargazers_count": 234027,
-      "forks_count": 32161,
+      "stargazers_count": 234325,
+      "forks_count": 32218,
       "archived": false,
       "created_at": "2025-04-30T20:08:00Z",
-      "updated_at": "2026-12-18T08:27:35Z",
-      "pushed_at": "2026-12-18T08:27:36Z",
+      "updated_at": "2026-12-19T08:00:55Z",
+      "pushed_at": "2026-12-19T08:03:09Z",
       "starred_at": "2026-07-25T15:36:53Z"
     },
     {
@@ -2024,12 +2024,12 @@
         "web-crawling",
         "web-scraping"
       ],
-      "stargazers_count": 89135,
-      "forks_count": 9328,
+      "stargazers_count": 89172,
+      "forks_count": 9334,
       "archived": false,
       "created_at": "2024-05-09T09:48:50Z",
-      "updated_at": "2026-12-18T08:22:02Z",
-      "pushed_at": "2026-12-16T10:55:59Z",
+      "updated_at": "2026-12-19T07:45:49Z",
+      "pushed_at": "2026-12-18T15:13:49Z",
       "starred_at": "2026-07-25T15:34:54Z"
     },
     {
@@ -2061,12 +2061,12 @@
         "web-search",
         "webscraping"
       ],
-      "stargazers_count": 221532,
-      "forks_count": 11658,
+      "stargazers_count": 221791,
+      "forks_count": 11673,
       "archived": false,
       "created_at": "2024-04-15T21:02:29Z",
-      "updated_at": "2026-12-18T08:25:10Z",
-      "pushed_at": "2026-12-17T21:55:43Z",
+      "updated_at": "2026-12-19T08:03:06Z",
+      "pushed_at": "2026-12-18T23:07:23Z",
       "starred_at": "2026-07-25T15:34:48Z"
     },
     {
@@ -2090,11 +2090,11 @@
         "trojan",
         "v2ray"
       ],
-      "stargazers_count": 59242,
-      "forks_count": 8915,
+      "stargazers_count": 59279,
+      "forks_count": 8916,
       "archived": false,
       "created_at": "2015-01-14T00:34:25Z",
-      "updated_at": "2026-12-18T08:17:02Z",
+      "updated_at": "2026-12-19T07:45:32Z",
       "pushed_at": "2026-12-01T06:56:06Z",
       "starred_at": "2026-07-25T15:32:51Z"
     },
@@ -2107,11 +2107,11 @@
       "homepage": "",
       "language": "Shell",
       "topics": [],
-      "stargazers_count": 176731,
-      "forks_count": 28903,
+      "stargazers_count": 176861,
+      "forks_count": 28921,
       "archived": false,
       "created_at": "2025-10-13T12:12:29Z",
-      "updated_at": "2026-12-18T08:26:04Z",
+      "updated_at": "2026-12-19T08:02:26Z",
       "pushed_at": "2026-12-03T17:06:38Z",
       "starred_at": "2026-07-25T15:29:43Z"
     },
@@ -2144,11 +2144,11 @@
         "trading-bot",
         "trading-strategies"
       ],
-      "stargazers_count": 16589,
-      "forks_count": 2025,
+      "stargazers_count": 16602,
+      "forks_count": 2029,
       "archived": false,
       "created_at": "2022-02-05T20:48:52Z",
-      "updated_at": "2026-12-18T07:57:35Z",
+      "updated_at": "2026-12-19T06:38:34Z",
       "pushed_at": "2026-12-11T08:21:31Z",
       "starred_at": "2026-07-25T15:29:16Z"
     },
@@ -2166,12 +2166,12 @@
         "datasets",
         "opendata"
       ],
-      "stargazers_count": 81042,
-      "forks_count": 12024,
+      "stargazers_count": 81062,
+      "forks_count": 12025,
       "archived": false,
       "created_at": "2014-11-20T06:20:50Z",
-      "updated_at": "2026-12-18T07:43:46Z",
-      "pushed_at": "2026-12-17T15:53:28Z",
+      "updated_at": "2026-12-19T06:55:50Z",
+      "pushed_at": "2026-12-18T15:50:18Z",
       "starred_at": "2026-07-25T15:29:01Z"
     },
     {
@@ -2204,12 +2204,12 @@
         "workflow",
         "workflow-automation"
       ],
-      "stargazers_count": 214520,
-      "forks_count": 61888,
+      "stargazers_count": 214623,
+      "forks_count": 61899,
       "archived": false,
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-18T08:21:24Z",
-      "pushed_at": "2026-12-18T08:27:15Z",
+      "updated_at": "2026-12-19T07:48:31Z",
+      "pushed_at": "2026-12-19T05:44:11Z",
       "starred_at": "2026-07-25T15:28:53Z"
     },
     {
@@ -2235,11 +2235,11 @@
         "xianyu",
         "xianyu-bot"
       ],
-      "stargazers_count": 22423,
-      "forks_count": 3543,
+      "stargazers_count": 22472,
+      "forks_count": 3547,
       "archived": false,
       "created_at": "2025-07-16T08:13:41Z",
-      "updated_at": "2026-12-18T08:24:51Z",
+      "updated_at": "2026-12-19T07:58:57Z",
       "pushed_at": "2026-12-18T02:31:07Z",
       "starred_at": "2026-07-25T15:28:46Z"
     },
@@ -2258,11 +2258,11 @@
         "resources",
         "unicorns"
       ],
-      "stargazers_count": 554478,
-      "forks_count": 39144,
+      "stargazers_count": 554938,
+      "forks_count": 39166,
       "archived": false,
       "created_at": "2014-07-11T13:42:37Z",
-      "updated_at": "2026-12-18T08:27:26Z",
+      "updated_at": "2026-12-19T08:04:59Z",
       "pushed_at": "2026-09-02T02:10:47Z",
       "starred_at": "2026-07-25T15:28:35Z"
     },
@@ -2283,11 +2283,11 @@
         "telegram-channel",
         "telegramgroups"
       ],
-      "stargazers_count": 25458,
+      "stargazers_count": 25480,
       "forks_count": 1659,
       "archived": false,
       "created_at": "2018-02-10T11:43:40Z",
-      "updated_at": "2026-12-18T07:48:12Z",
+      "updated_at": "2026-12-19T07:31:15Z",
       "pushed_at": "2026-12-17T06:24:22Z",
       "starred_at": "2026-07-25T15:27:44Z"
     },
@@ -2303,12 +2303,12 @@
         "awesome",
         "jobleap"
       ],
-      "stargazers_count": 13413,
-      "forks_count": 1183,
+      "stargazers_count": 13501,
+      "forks_count": 1191,
       "archived": false,
       "created_at": "2024-11-12T09:39:58Z",
-      "updated_at": "2026-12-18T08:27:42Z",
-      "pushed_at": "2026-12-18T02:33:37Z",
+      "updated_at": "2026-12-19T08:05:25Z",
+      "pushed_at": "2026-12-19T02:25:19Z",
       "starred_at": "2026-07-25T15:27:34Z"
     },
     {
@@ -2324,11 +2324,11 @@
         "awesome-list",
         "list"
       ],
-      "stargazers_count": 56260,
-      "forks_count": 5386,
+      "stargazers_count": 56354,
+      "forks_count": 5404,
       "archived": false,
       "created_at": "2015-01-02T00:31:34Z",
-      "updated_at": "2026-12-18T08:15:07Z",
+      "updated_at": "2026-12-19T07:39:11Z",
       "pushed_at": "2026-09-21T15:00:51Z",
       "starred_at": "2026-07-25T15:27:26Z"
     },
@@ -2348,11 +2348,11 @@
         "mcp",
         "rag"
       ],
-      "stargazers_count": 42453,
+      "stargazers_count": 42462,
       "forks_count": 6779,
       "archived": false,
       "created_at": "2024-10-21T10:43:24Z",
-      "updated_at": "2026-12-18T08:14:05Z",
+      "updated_at": "2026-12-19T06:12:48Z",
       "pushed_at": "2026-11-01T04:39:16Z",
       "starred_at": "2026-07-25T15:05:24Z"
     },
@@ -2371,12 +2371,12 @@
         "llm",
         "mcp"
       ],
-      "stargazers_count": 17326,
-      "forks_count": 1975,
+      "stargazers_count": 17328,
+      "forks_count": 1976,
       "archived": false,
       "created_at": "2025-02-16T13:57:00Z",
-      "updated_at": "2026-12-17T16:55:55Z",
-      "pushed_at": "2026-12-17T14:57:29Z",
+      "updated_at": "2026-12-19T07:13:18Z",
+      "pushed_at": "2026-12-19T06:45:08Z",
       "starred_at": "2026-07-25T15:03:43Z"
     },
     {
@@ -2409,12 +2409,12 @@
         "self-hosted",
         "workflow-automation"
       ],
-      "stargazers_count": 188594,
-      "forks_count": 45773,
+      "stargazers_count": 188608,
+      "forks_count": 45774,
       "archived": false,
       "created_at": "2023-03-16T09:21:07Z",
-      "updated_at": "2026-12-18T08:07:32Z",
-      "pushed_at": "2026-12-18T08:25:33Z",
+      "updated_at": "2026-12-19T07:58:21Z",
+      "pushed_at": "2026-12-19T08:00:39Z",
       "starred_at": "2026-07-25T15:03:14Z"
     },
     {
@@ -2441,12 +2441,12 @@
         "ollama",
         "qwen"
       ],
-      "stargazers_count": 190568,
-      "forks_count": 19684,
+      "stargazers_count": 190673,
+      "forks_count": 19707,
       "archived": false,
       "created_at": "2023-06-26T19:39:32Z",
-      "updated_at": "2026-12-18T08:27:54Z",
-      "pushed_at": "2026-12-18T08:20:00Z",
+      "updated_at": "2026-12-19T07:57:50Z",
+      "pushed_at": "2026-12-19T08:04:34Z",
       "starred_at": "2026-07-25T15:02:33Z"
     },
     {
@@ -2458,11 +2458,11 @@
       "homepage": null,
       "language": "Jupyter Notebook",
       "topics": [],
-      "stargazers_count": 56454,
-      "forks_count": 6935,
+      "stargazers_count": 56490,
+      "forks_count": 6946,
       "archived": false,
       "created_at": "2023-08-15T20:23:51Z",
-      "updated_at": "2026-12-18T08:23:23Z",
+      "updated_at": "2026-12-19T07:25:30Z",
       "pushed_at": "2026-12-15T18:39:55Z",
       "starred_at": "2026-07-25T15:01:51Z"
     },
@@ -2496,12 +2496,12 @@
         "tutorial",
         "typescript"
       ],
-      "stargazers_count": 83524,
-      "forks_count": 15065,
+      "stargazers_count": 83627,
+      "forks_count": 15098,
       "archived": false,
       "created_at": "2026-03-18T18:38:02Z",
-      "updated_at": "2026-12-18T08:26:42Z",
-      "pushed_at": "2026-12-18T04:13:26Z",
+      "updated_at": "2026-12-19T07:58:14Z",
+      "pushed_at": "2026-12-18T23:52:44Z",
       "starred_at": "2026-07-25T15:01:15Z"
     },
     {
@@ -2524,12 +2524,12 @@
         "nlp",
         "rnn"
       ],
-      "stargazers_count": 71988,
-      "forks_count": 14103,
+      "stargazers_count": 72023,
+      "forks_count": 14112,
       "archived": false,
       "created_at": "2021-03-03T16:27:36Z",
-      "updated_at": "2026-12-18T07:05:53Z",
-      "pushed_at": "2026-12-16T20:19:02Z",
+      "updated_at": "2026-12-19T07:31:29Z",
+      "pushed_at": "2026-12-19T07:45:41Z",
       "starred_at": "2026-07-25T15:00:38Z"
     },
     {
@@ -2553,12 +2553,12 @@
         "microsoft-foundry",
         "semantic-kernel"
       ],
-      "stargazers_count": 83452,
-      "forks_count": 27340,
+      "stargazers_count": 83523,
+      "forks_count": 27356,
       "archived": false,
       "created_at": "2024-11-28T10:42:52Z",
-      "updated_at": "2026-12-18T08:23:23Z",
-      "pushed_at": "2026-12-13T01:00:35Z",
+      "updated_at": "2026-12-19T08:00:25Z",
+      "pushed_at": "2026-12-19T07:06:05Z",
       "starred_at": "2026-07-25T15:00:30Z"
     },
     {
@@ -2576,11 +2576,11 @@
         "machine-learning",
         "roadmap"
       ],
-      "stargazers_count": 85802,
-      "forks_count": 9978,
+      "stargazers_count": 85830,
+      "forks_count": 9984,
       "archived": false,
       "created_at": "2023-06-17T22:16:25Z",
-      "updated_at": "2026-12-18T07:55:53Z",
+      "updated_at": "2026-12-19T07:24:59Z",
       "pushed_at": "2026-02-05T13:09:26Z",
       "starred_at": "2026-07-25T14:59:49Z"
     },
@@ -2608,12 +2608,12 @@
         "semantic-search",
         "transformers"
       ],
-      "stargazers_count": 125603,
-      "forks_count": 67887,
+      "stargazers_count": 125649,
+      "forks_count": 67904,
       "archived": false,
       "created_at": "2023-06-19T16:28:59Z",
-      "updated_at": "2026-12-18T07:53:48Z",
-      "pushed_at": "2026-12-17T03:46:37Z",
+      "updated_at": "2026-12-19T07:24:49Z",
+      "pushed_at": "2026-12-19T07:32:26Z",
       "starred_at": "2026-07-25T14:59:11Z"
     },
     {
@@ -2630,7 +2630,7 @@
         "llms"
       ],
       "stargazers_count": 1101,
-      "forks_count": 152,
+      "forks_count": 153,
       "archived": false,
       "created_at": "2026-01-15T10:39:35Z",
       "updated_at": "2026-12-17T03:27:37Z",
@@ -2655,11 +2655,11 @@
         "rl",
         "rlhf"
       ],
-      "stargazers_count": 1017,
+      "stargazers_count": 1018,
       "forks_count": 138,
       "archived": false,
       "created_at": "2025-05-27T02:57:55Z",
-      "updated_at": "2026-12-18T05:01:11Z",
+      "updated_at": "2026-12-18T20:04:32Z",
       "pushed_at": "2026-12-14T07:23:37Z",
       "starred_at": "2026-07-25T14:55:56Z"
     },
@@ -2716,12 +2716,12 @@
         "software-architect-roadmap",
         "vue-roadmap"
       ],
-      "stargazers_count": 374054,
-      "forks_count": 45513,
+      "stargazers_count": 374096,
+      "forks_count": 45512,
       "archived": false,
       "created_at": "2017-03-15T13:45:52Z",
-      "updated_at": "2026-12-18T08:26:42Z",
-      "pushed_at": "2026-12-16T17:26:40Z",
+      "updated_at": "2026-12-19T07:33:30Z",
+      "pushed_at": "2026-12-18T17:30:58Z",
       "starred_at": "2026-07-25T14:54:42Z"
     },
     {
@@ -2744,12 +2744,12 @@
         "openai",
         "python"
       ],
-      "stargazers_count": 1998,
-      "forks_count": 487,
+      "stargazers_count": 1999,
+      "forks_count": 488,
       "archived": false,
       "created_at": "2026-04-01T19:54:54Z",
-      "updated_at": "2026-12-18T07:10:31Z",
-      "pushed_at": "2026-12-18T03:40:45Z",
+      "updated_at": "2026-12-19T05:15:06Z",
+      "pushed_at": "2026-12-19T03:39:02Z",
       "starred_at": "2026-07-25T14:46:35Z"
     },
     {
@@ -2761,11 +2761,11 @@
       "homepage": null,
       "language": "Python",
       "topics": [],
-      "stargazers_count": 1626,
+      "stargazers_count": 1630,
       "forks_count": 971,
       "archived": false,
       "created_at": "2026-04-15T15:09:53Z",
-      "updated_at": "2026-12-17T13:26:50Z",
+      "updated_at": "2026-12-18T19:39:11Z",
       "pushed_at": "2026-12-10T12:21:56Z",
       "starred_at": "2026-07-25T14:43:12Z"
     },
@@ -2791,11 +2791,11 @@
         "software-engineering",
         "study-plan"
       ],
-      "stargazers_count": 365852,
-      "forks_count": 85224,
+      "stargazers_count": 365850,
+      "forks_count": 85217,
       "archived": false,
       "created_at": "2016-06-06T02:34:12Z",
-      "updated_at": "2026-12-18T08:25:37Z",
+      "updated_at": "2026-12-19T06:44:33Z",
       "pushed_at": "2026-11-07T16:03:02Z",
       "starred_at": "2026-07-25T14:40:53Z"
     },
@@ -2828,11 +2828,11 @@
         "agent",
         "phone-use-agent"
       ],
-      "stargazers_count": 26806,
-      "forks_count": 4075,
+      "stargazers_count": 26811,
+      "forks_count": 4078,
       "archived": false,
       "created_at": "2025-12-08T09:23:44Z",
-      "updated_at": "2026-12-18T07:11:51Z",
+      "updated_at": "2026-12-19T02:07:46Z",
       "pushed_at": "2026-03-06T08:38:39Z",
       "starred_at": "2026-07-25T14:36:08Z"
     },
@@ -2875,11 +2875,11 @@
         "zotero-addon",
         "zotero-plugin"
       ],
-      "stargazers_count": 8542,
+      "stargazers_count": 8544,
       "forks_count": 276,
       "archived": false,
       "created_at": "2022-04-27T15:46:23Z",
-      "updated_at": "2026-12-18T07:48:32Z",
+      "updated_at": "2026-12-19T05:31:13Z",
       "pushed_at": "2026-12-17T18:08:27Z",
       "starred_at": "2026-07-25T11:23:24Z"
     },
@@ -2900,11 +2900,11 @@
         "zotero-plugin",
         "zotero7"
       ],
-      "stargazers_count": 12461,
-      "forks_count": 543,
+      "stargazers_count": 12463,
+      "forks_count": 544,
       "archived": false,
       "created_at": "2022-03-09T08:42:33Z",
-      "updated_at": "2026-12-18T01:26:20Z",
+      "updated_at": "2026-12-18T13:13:40Z",
       "pushed_at": "2026-12-17T18:06:48Z",
       "starred_at": "2026-07-25T11:19:58Z"
     },
@@ -2998,11 +2998,11 @@
         "python-3",
         "wheel"
       ],
-      "stargazers_count": 5485,
+      "stargazers_count": 5487,
       "forks_count": 1060,
       "archived": false,
       "created_at": "2016-04-08T13:36:40Z",
-      "updated_at": "2026-12-18T02:39:51Z",
+      "updated_at": "2026-12-19T03:01:03Z",
       "pushed_at": "2026-11-25T09:36:21Z",
       "starred_at": "2026-07-25T11:07:56Z"
     },
@@ -3030,11 +3030,11 @@
         "opencv3"
       ],
       "stargazers_count": 23289,
-      "forks_count": 11610,
+      "forks_count": 11609,
       "archived": false,
       "created_at": "2015-02-17T08:00:51Z",
       "updated_at": "2026-12-16T06:56:21Z",
-      "pushed_at": "2026-12-14T09:42:15Z",
+      "pushed_at": "2026-12-18T17:30:09Z",
       "starred_at": "2026-07-25T11:07:54Z"
     },
     {
@@ -3081,11 +3081,11 @@
         "nlp-projects",
         "python"
       ],
-      "stargazers_count": 38125,
-      "forks_count": 7573,
+      "stargazers_count": 38127,
+      "forks_count": 7574,
       "archived": false,
       "created_at": "2021-01-02T12:08:37Z",
-      "updated_at": "2026-12-18T07:45:55Z",
+      "updated_at": "2026-12-19T07:35:32Z",
       "pushed_at": "2026-09-26T00:44:47Z",
       "starred_at": "2026-07-25T11:04:03Z"
     },
@@ -3104,12 +3104,12 @@
         "indie",
         "money"
       ],
-      "stargazers_count": 1968,
+      "stargazers_count": 1969,
       "forks_count": 145,
       "archived": false,
       "created_at": "2024-11-13T01:10:23Z",
-      "updated_at": "2026-12-18T06:23:12Z",
-      "pushed_at": "2026-12-18T02:34:03Z",
+      "updated_at": "2026-12-19T06:26:17Z",
+      "pushed_at": "2026-12-19T02:25:27Z",
       "starred_at": "2026-07-25T09:58:26Z"
     },
     {
@@ -3138,12 +3138,12 @@
         "zotero",
         "zotero-plugin"
       ],
-      "stargazers_count": 1932,
+      "stargazers_count": 1933,
       "forks_count": 109,
       "archived": false,
       "created_at": "2025-10-29T06:48:26Z",
-      "updated_at": "2026-12-16T17:12:22Z",
-      "pushed_at": "2026-12-18T05:31:51Z",
+      "updated_at": "2026-12-18T20:16:51Z",
+      "pushed_at": "2026-12-18T22:07:48Z",
       "starred_at": "2026-07-24T15:10:04Z"
     },
     {
@@ -3176,12 +3176,12 @@
         "sillytavern",
         "virtual-companion"
       ],
-      "stargazers_count": 1403,
-      "forks_count": 192,
+      "stargazers_count": 1412,
+      "forks_count": 193,
       "archived": false,
       "created_at": "2026-07-03T04:24:24Z",
-      "updated_at": "2026-12-18T08:23:00Z",
-      "pushed_at": "2026-12-18T08:20:13Z",
+      "updated_at": "2026-12-19T03:07:39Z",
+      "pushed_at": "2026-12-19T07:57:19Z",
       "starred_at": "2026-07-24T13:42:13Z"
     }
   ]
