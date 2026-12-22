@@ -3,7 +3,7 @@
 自动同步 GitHub 用户 [nichenlu5](https://github.com/nichenlu5) 的公开 Star 收藏，生成结构化 JSON，便于其他工具和 AI 读取与分析。
 
 - 当前收藏总数：**127**
-- 数据最后更新时间（UTC）：**2026-12-21T09:08:48Z**
+- 数据最后更新时间（UTC）：**2026-12-22T09:09:09Z**
 - 数据文件：[`data/stars.json`](data/stars.json)
 
 ## 最近 Star 的项目
@@ -26,15 +26,15 @@
 | 名称 | 数量 |
 | --- | ---: |
 | Python | 30 |
-| TypeScript | 23 |
+| TypeScript | 24 |
 | Jupyter Notebook | 12 |
 | JavaScript | 6 |
 | C | 4 |
 | Go | 3 |
-| MDX | 3 |
 | PHP | 3 |
 | HTML | 3 |
 | Rust | 3 |
+| MDX | 2 |
 | Shell | 2 |
 | CSS | 2 |
 | Ruby | 1 |
